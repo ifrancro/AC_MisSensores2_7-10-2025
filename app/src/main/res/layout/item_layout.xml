@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="6dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="140dp"
+        android:orientation="vertical"
+        android:background="@drawable/lol"
+        android:padding="12dp">
+
+        <TextView
+            android:id="@+id/txtNombre"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Nombre"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/txtTipo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tipo:" />
+
+        <TextView
+            android:id="@+id/txtFabricante"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Fabricante:" />
+
+        <TextView
+            android:id="@+id/txtPotencia"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Potencia:" />
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>
